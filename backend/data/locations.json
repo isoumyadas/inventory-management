@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1",
+    "name": "Warehouse A",
+    "description": "Main storage area"
+  },
+  {
+    "id": "2",
+    "name": "Warehouse B",
+    "description": "Secondary storage"
+  },
+  {
+    "id": "3",
+    "name": "Office",
+    "description": "Office supplies storage"
+  },
+  {
+    "id": "4",
+    "name": "Showroom",
+    "description": "Display area"
+  }
+]

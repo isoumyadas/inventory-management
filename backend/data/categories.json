@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1",
+    "name": "Electronics",
+    "color": "#3B82F6"
+  },
+  {
+    "id": "2",
+    "name": "Furniture",
+    "color": "#10B981"
+  },
+  {
+    "id": "3",
+    "name": "Office Supplies",
+    "color": "#F59E0B"
+  },
+  {
+    "id": "4",
+    "name": "Equipment",
+    "color": "#8B5CF6"
+  }
+]

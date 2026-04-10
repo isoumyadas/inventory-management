@@ -1,0 +1,107 @@
+[
+  {
+    "id": "1",
+    "name": "Laptop Pro 15\"",
+    "sku": "LAP-001",
+    "quantity": 25,
+    "category": "Electronics",
+    "location": "Warehouse A",
+    "price": 1299.99,
+    "description": "High-performance laptop with 16GB RAM",
+    "supplier": {
+      "name": "TechSupplier Inc",
+      "contact": "John Doe",
+      "email": "john@techsupplier.com",
+      "phone": "+1-555-0100"
+    },
+    "customFields": [
+      {
+        "key": "Warranty",
+        "value": "2 years"
+      }
+    ],
+    "images": [],
+    "notes": "Popular item during back-to-school season",
+    "lastUpdated": "2026-04-10T20:07:08.370Z",
+    "createdAt": "2026-04-10T20:07:08.370Z",
+    "lowStockThreshold": 10
+  },
+  {
+    "id": "2",
+    "name": "Office Chair",
+    "sku": "CHR-002",
+    "quantity": 50,
+    "category": "Furniture",
+    "location": "Warehouse B",
+    "price": 299.99,
+    "description": "Ergonomic office chair with lumbar support",
+    "supplier": {
+      "name": "Furniture Plus",
+      "contact": "Jane Smith",
+      "email": "jane@furnitureplus.com",
+      "phone": "+1-555-0200"
+    },
+    "customFields": [
+      {
+        "key": "Color",
+        "value": "Black"
+      }
+    ],
+    "images": [],
+    "notes": "",
+    "lastUpdated": "2026-04-10T20:13:12.302Z",
+    "createdAt": "2026-04-10T20:07:08.370Z",
+    "lowStockThreshold": 20
+  },
+  {
+    "id": "3",
+    "name": "Wireless Mouse",
+    "sku": "MOU-003",
+    "quantity": 8,
+    "category": "Electronics",
+    "location": "Office",
+    "price": 49.99,
+    "description": "Wireless optical mouse with USB receiver",
+    "supplier": {
+      "name": "TechSupplier Inc",
+      "contact": "John Doe",
+      "email": "john@techsupplier.com",
+      "phone": "+1-555-0100"
+    },
+    "customFields": [],
+    "images": [],
+    "notes": "Low stock - reorder needed",
+    "lastUpdated": "2026-04-10T20:07:08.370Z",
+    "createdAt": "2026-04-10T20:07:08.370Z",
+    "lowStockThreshold": 15
+  },
+  {
+    "name": "Chair",
+    "sku": "IFAOVPQT",
+    "quantity": 6,
+    "category": "Office Supplies",
+    "location": "Office",
+    "price": 100.78,
+    "description": "The chair",
+    "supplier": {
+      "name": "Soumya",
+      "contact": "sam",
+      "email": "soumya@test.com",
+      "phone": "8877788870"
+    },
+    "customFields": [
+      {
+        "key": "Hello",
+        "value": "hello"
+      }
+    ],
+    "images": [
+      "/uploads/1775852150199-347317026.jpeg"
+    ],
+    "notes": "Nothing",
+    "lowStockThreshold": 10,
+    "id": "mntcj5aebqzdamo9le6",
+    "createdAt": "2026-04-10T20:16:11.654Z",
+    "lastUpdated": "2026-04-10T20:16:11.654Z"
+  }
+]
